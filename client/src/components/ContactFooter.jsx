@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Feather, Mail, MapPin, Send, CheckCircle2 } from 'lucide-react';
+import { Mail, MapPin, Send, CheckCircle2 } from 'lucide-react';
 import api from '../api/axios';
 
 export default function ContactFooter() {
@@ -39,11 +39,15 @@ export default function ContactFooter() {
         <div className="grid lg:grid-cols-12 gap-12 pb-16 border-b border-ink-light/10 dark:border-ink-dark/15">
           {/* Studio Info */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-full border border-accent-red/60 flex items-center justify-center">
-                <Feather className="w-4 h-4 text-accent-red" />
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/60 bg-black shrink-0">
+                <img
+                  src="/images/cosmecion-logo.jpg"
+                  alt="cosmecion logo"
+                  className="w-full h-full object-cover"
+                />
               </div>
-              <span className="font-serif text-2xl font-semibold">Themistos Atelier</span>
+              <span className="font-serif text-2xl font-semibold">cosmecion</span>
             </div>
             <p className="text-sm text-muted-light dark:text-muted-dark max-w-md leading-relaxed">
               Original graphite, charcoal, and fine-line ink works crafted on archival cotton
@@ -53,11 +57,11 @@ export default function ContactFooter() {
             <div className="space-y-2 text-xs text-muted-light dark:text-muted-dark">
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-accent-red" />
-                studio@themistos.art
+                studio@cosmecion.in
               </p>
               <p className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-accent-red" />
-                Kala Ghoda Studio, Mumbai · Indiranagar Atelier, Bengaluru
+                cosmecion Studio, Pipariya, Madhya Pradesh
               </p>
             </div>
 
@@ -145,7 +149,7 @@ export default function ContactFooter() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-light dark:text-muted-dark">
-          <p>© {new Date().getFullYear()} Themistos Atelier. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} cosmecion — Pipariya. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="#gallery" className="hover:text-accent-red">
               Catalogue

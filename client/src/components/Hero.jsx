@@ -52,7 +52,7 @@ export default function Hero() {
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-accent-red/40 bg-surface-light dark:bg-surface-dark text-xs font-medium tracking-wide text-accent-red">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>BESPOKE MONOCHROME &amp; CRIMSON ATELIER</span>
+              <span>COSMECION · PIPARIYA ART STUDIO</span>
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-semibold leading-[1.04] tracking-tight">
@@ -62,7 +62,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-base sm:text-lg text-muted-light dark:text-muted-dark max-w-xl leading-relaxed">
-              Elena Themistos crafts museum-grade original sketches, fine-line
+              Born in Pipariya, cosmecion crafts museum-grade original sketches, fine-line
               architectural plates, and heirloom customised portraits on 300gsm
               cotton rag — dispatched across India and worldwide.
             </p>

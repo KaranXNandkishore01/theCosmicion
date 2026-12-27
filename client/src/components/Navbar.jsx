@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ShoppingBag, Sun, Moon, Menu, X, Feather, ShieldCheck } from 'lucide-react';
+import { ShoppingBag, Sun, Moon, Menu, X, ShieldCheck } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 import { useCart } from '../context/CartContext';
@@ -35,15 +35,19 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
         {/* Brand */}
         <Link to="/" className="flex items-center gap-2.5 group">
-          <div className="w-9 h-9 rounded-full border border-accent-red/60 flex items-center justify-center bg-surface-light dark:bg-surface-dark group-hover:bg-accent-red group-hover:text-white transition-colors">
-            <Feather className="w-4 h-4 text-accent-red group-hover:text-white transition-colors" />
+          <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/60 bg-black shrink-0 group-hover:border-accent-red transition-colors">
+            <img
+              src="/images/cosmecion-logo.jpg"
+              alt="cosmecion logo"
+              className="w-full h-full object-cover"
+            />
           </div>
           <div>
             <span className="font-serif text-xl sm:text-2xl font-semibold tracking-tight block leading-none">
-              Themistos Atelier
+              cosmecion
             </span>
             <span className="text-[10px] uppercase tracking-[0.22em] text-muted-light dark:text-muted-dark">
-              Monochrome &amp; Crimson Studio
+              Pipariya · Sketch Atelier
             </span>
           </div>
         </Link>

@@ -1,4 +1,4 @@
-# Themistos Atelier — Sketch Art Gallery & Commission Portfolio (MERN)
+# cosmecion (Pipariya) — Sketch Art Gallery & Commission Portfolio (MERN)
 
 A full-stack **Sketch Art Gallery & Customised Commission Portfolio** built with **MongoDB, Express.js, React (Vite), Node.js, Tailwind CSS, and Framer Motion** in a bold **Red, Black, White & Grey** editorial aesthetic with **Indian English** copy and `₹` (INR) pricing.
 

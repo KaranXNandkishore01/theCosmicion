@@ -44,7 +44,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Health check
 app.get('/api/health', (_req, res) => {
-  res.json({ status: 'ok', service: 'Themistos Atelier API' });
+  res.json({ status: 'ok', service: 'cosmecion Pipariya API' });
 });
 
 // Routes

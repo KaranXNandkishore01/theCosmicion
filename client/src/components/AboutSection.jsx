@@ -32,13 +32,13 @@ export default function AboutSection() {
             The Artist &amp; Studio
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight">
-            Elena Themistos — Slowing time down, one pencil stroke at a time.
+            cosmecion, Pipariya — Slowing time down, one pencil stroke at a time.
           </h2>
           <p className="text-muted-light dark:text-muted-dark leading-relaxed">
-            Trained in classical academic drawing, Elena founded Themistos Atelier
-            to honour the quiet permanence of hand-drawn work across India and Europe.
-            Each artwork is built patiently over 30 to 60 hours using acid-free 300gsm
-            Arches cotton rag, German Lumograph graphite, and natural willow charcoal.
+            Rooted in Pipariya, Madhya Pradesh, cosmecion honours the quiet permanence
+            of hand-drawn work across India and beyond. Each artwork is built patiently
+            over 30 to 60 hours using acid-free 300gsm Arches cotton rag, German
+            Lumograph graphite, and natural willow charcoal.
           </p>
 
           <div className="grid sm:grid-cols-3 gap-4 pt-4">
