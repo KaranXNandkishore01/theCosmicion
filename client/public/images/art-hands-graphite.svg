@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <radialGradient id="paper2" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#E7E2D6"/>
+    </radialGradient>
+    <pattern id="crosshatch" width="7" height="7" patternTransform="rotate(-30)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#18181B" stroke-width="0.65" stroke-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#paper2)"/>
+  <!-- Cello fingerboard & strings -->
+  <path d="M350 60 L440 60 L470 920 L320 920 Z" fill="url(#crosshatch)" stroke="#27272A" stroke-width="1.5" stroke-opacity="0.6"/>
+  <line x1="370" y1="60" x2="348" y2="920" stroke="#18181B" stroke-width="1.4" stroke-opacity="0.65"/>
+  <line x1="392" y1="60" x2="380" y2="920" stroke="#18181B" stroke-width="1.2" stroke-opacity="0.65"/>
+  <line x1="414" y1="60" x2="414" y2="920" stroke="#18181B" stroke-width="1.0" stroke-opacity="0.65"/>
+  <line x1="432" y1="60" x2="446" y2="920" stroke="#18181B" stroke-width="0.9" stroke-opacity="0.65"/>
+  <!-- Left hand poised on strings -->
+  <path d="M190 420 C250 385, 315 385, 355 410 C385 430, 415 445, 425 470 C410 490, 365 480, 330 468 C295 456, 250 485, 195 510 Z" fill="#F3F0E8" stroke="#18181B" stroke-width="2"/>
+  <path d="M345 405 C380 398, 420 404, 435 425 C420 442, 375 435, 345 425" fill="#F3F0E8" stroke="#18181B" stroke-width="1.8"/>
+  <path d="M335 445 C370 440, 410 448, 422 468" fill="none" stroke="#18181B" stroke-width="1.8"/>
+  <path d="M318 478 C355 476, 392 485, 405 504" fill="none" stroke="#18181B" stroke-width="1.8"/>
+  <!-- Bow & right hand -->
+  <line x1="110" y1="685" x2="700" y2="615" stroke="#18181B" stroke-width="4" stroke-opacity="0.75"/>
+  <line x1="112" y1="692" x2="698" y2="622" stroke="#52525B" stroke-width="1.2" stroke-opacity="0.6"/>
+  <path d="M510 590 C560 560, 625 570, 665 610 C675 645, 645 675, 595 670 C550 665, 515 645, 510 590 Z" fill="#F3F0E8" stroke="#18181B" stroke-width="2"/>
+  <path d="M545 605 C565 628, 595 632, 625 618" fill="none" stroke="#18181B" stroke-width="1.5"/>
+  <text x="580" y="925" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#27272A" fill-opacity="0.55">E. Themistos</text>
+</svg>

@@ -1,0 +1,195 @@
+import { useEffect, useState } from 'react';
+import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
+import { ArrowRight, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
+
+const HERO_SLIDES = [
+  {
+    title: 'Silent Reverie in 4B',
+    price: '₹48,500',
+    subtitle: 'Graphite on 300gsm Arches Cotton',
+    image: '/images/art-portrait-graphite.svg',
+  },
+  {
+    title: 'Venetian Archway at Dusk',
+    price: '₹39,000',
+    subtitle: 'Willow Charcoal on Fabriano Paper',
+    image: '/images/art-architecture-charcoal.jpg',
+  },
+  {
+    title: 'Nocturne in Charcoal & Crimson',
+    price: '₹58,000',
+    subtitle: 'Vine Charcoal & Pastel Study',
+    image: '/images/art-abstract-charcoal.jpg',
+  },
+];
+
+export default function Hero() {
+  const [slideIdx, setSlideIdx] = useState(0);
+  const { scrollY } = useScroll();
+  const imageParallax = useTransform(scrollY, [0, 500], [0, 48]);
+  const textParallax = useTransform(scrollY, [0, 500], [0, -24]);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const current = HERO_SLIDES[slideIdx];
+
+  return (
+    <section className="relative overflow-hidden paper-grain border-b border-ink-light/10 dark:border-ink-dark/15">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-16 lg:pb-24">
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          {/* Left Editorial Copy */}
+          <motion.div
+            style={{ y: textParallax }}
+            initial={{ opacity: 0, x: -30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.75, ease: 'easeOut' }}
+            className="lg:col-span-6 space-y-7"
+          >
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-accent-red/40 bg-surface-light dark:bg-surface-dark text-xs font-medium tracking-wide text-accent-red">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>BESPOKE MONOCHROME &amp; CRIMSON ATELIER</span>
+            </div>
+
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-semibold leading-[1.04] tracking-tight">
+              Every line holds a{' '}
+              <span className="italic text-accent-red">vivid memory</span> in
+              graphite &amp; charcoal.
+            </h1>
+
+            <p className="text-base sm:text-lg text-muted-light dark:text-muted-dark max-w-xl leading-relaxed">
+              Elena Themistos crafts museum-grade original sketches, fine-line
+              architectural plates, and heirloom customised portraits on 300gsm
+              cotton rag — dispatched across India and worldwide.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#gallery"
+                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-accent-red text-white text-sm font-medium hover:bg-accent-crimson transition-all shadow-gallery dark:shadow-gallery-dark"
+              >
+                <span>Explore Catalogue</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+
+              <a
+                href="#commissions"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-ink-light/30 dark:border-ink-dark/30 hover:border-accent-red hover:text-accent-red text-sm font-medium transition-colors"
+              >
+                <span>Commission a Sketch</span>
+              </a>
+            </div>
+
+            <div className="pt-6 grid grid-cols-3 gap-6 border-t border-ink-light/10 dark:border-ink-dark/15 max-w-md">
+              <div>
+                <p className="font-serif text-2xl sm:text-3xl font-semibold">420+</p>
+                <p className="text-xs text-muted-light dark:text-muted-dark mt-0.5">
+                  Originals Collected
+                </p>
+              </div>
+              <div>
+                <p className="font-serif text-2xl sm:text-3xl font-semibold">12 yrs</p>
+                <p className="text-xs text-muted-light dark:text-muted-dark mt-0.5">
+                  Studio Practice
+                </p>
+              </div>
+              <div>
+                <p className="font-serif text-2xl sm:text-3xl font-semibold">28</p>
+                <p className="text-xs text-muted-light dark:text-muted-dark mt-0.5">
+                  Cities &amp; Countries
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Right Sliding Showcase */}
+          <motion.div
+            style={{ y: imageParallax }}
+            initial={{ opacity: 0, x: 30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.12, ease: 'easeOut' }}
+            className="lg:col-span-6 relative"
+          >
+            <div className="relative mx-auto max-w-lg">
+              <div className="absolute -inset-3 sm:-inset-4 border-2 border-accent-red/50 rounded-2xl pointer-events-none translate-x-3 translate-y-3" />
+
+              <div className="relative rounded-2xl overflow-hidden bg-surface-light dark:bg-surface-dark border border-ink-light/15 dark:border-ink-dark/15 shadow-gallery dark:shadow-gallery-dark">
+                <div className="aspect-[4/5] overflow-hidden relative bg-surface-light dark:bg-canvas-dark">
+                  <AnimatePresence mode="wait">
+                    <motion.img
+                      key={current.image}
+                      src={current.image}
+                      alt={current.title}
+                      initial={{ opacity: 0, x: 40 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0, x: -40 }}
+                      transition={{ duration: 0.45, ease: 'easeInOut' }}
+                      className="w-full h-full object-cover"
+                    />
+                  </AnimatePresence>
+
+                  {/* Slide Controls */}
+                  <div className="absolute bottom-4 right-4 flex items-center gap-2">
+                    <button
+                      onClick={() =>
+                        setSlideIdx((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
+                      }
+                      aria-label="Previous featured artwork"
+                      className="p-2 rounded-full bg-ink-light/80 text-white hover:bg-accent-red transition-colors"
+                    >
+                      <ChevronLeft className="w-4 h-4" />
+                    </button>
+                    <button
+                      onClick={() => setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length)}
+                      aria-label="Next featured artwork"
+                      className="p-2 rounded-full bg-ink-light/80 text-white hover:bg-accent-red transition-colors"
+                    >
+                      <ChevronRight className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+
+                <div className="p-5 flex items-center justify-between bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15">
+                  <div>
+                    <p className="text-[11px] uppercase tracking-[0.2em] text-accent-red font-semibold">
+                      Featured Original · 0{slideIdx + 1}/0{HERO_SLIDES.length}
+                    </p>
+                    <h2 className="font-serif text-xl font-semibold mt-0.5">{current.title}</h2>
+                  </div>
+                  <div className="text-right">
+                    <p className="font-serif text-lg font-bold">{current.price}</p>
+                    <p className="text-xs text-muted-light dark:text-muted-dark">
+                      {current.subtitle}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+
+      {/* Continuous Sliding Ticker Strip */}
+      <div className="bg-ink-light text-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15 py-3 overflow-hidden">
+        <div className="animate-marquee flex items-center gap-10 text-xs uppercase tracking-[0.25em] font-medium whitespace-nowrap">
+          {[...Array(2)].map((_, i) => (
+            <div key={i} className="flex items-center gap-10">
+              <span>Hand-Drawn Graphite &amp; Charcoal</span>
+              <span className="text-accent-red">◆</span>
+              <span>300gsm Archival Cotton Paper</span>
+              <span className="text-accent-red">◆</span>
+              <span>Customised Heirloom Portraits</span>
+              <span className="text-accent-red">◆</span>
+              <span>Insured Pan-India &amp; Global Dispatch</span>
+              <span className="text-accent-red">◆</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
