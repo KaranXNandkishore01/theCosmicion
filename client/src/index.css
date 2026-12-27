@@ -8,7 +8,14 @@
   }
 
   body {
-    @apply bg-canvas-light text-ink-light dark:bg-canvas-dark dark:text-ink-dark font-sans overflow-x-hidden;
+    @apply bg-canvas-light text-ink-light dark:bg-canvas-dark dark:text-ink-dark overflow-x-hidden;
+    font-family: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
+    font-weight: normal;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, span, a, button, input, textarea, select, label {
+    font-family: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
+    font-weight: normal;
   }
 }
 

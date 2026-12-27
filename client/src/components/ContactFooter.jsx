@@ -40,11 +40,11 @@ export default function ContactFooter() {
           {/* Studio Info */}
           <div className="lg:col-span-5 space-y-6">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/60 bg-black shrink-0">
+              <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)]">
                 <img
-                  src="/images/cosmecion-logo.jpg"
+                  src="/images/cosmecion-logo.png"
                   alt="cosmecion logo"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.75)]"
                 />
               </div>
               <span className="font-serif text-2xl font-semibold">cosmecion</span>

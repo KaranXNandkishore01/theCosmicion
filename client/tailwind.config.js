@@ -27,8 +27,8 @@ export default {
         },
       },
       fontFamily: {
-        serif: ['"Bodoni Moda"', 'Georgia', 'serif'],
-        sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        serif: ['Avenir', 'Montserrat', 'Corbel', '"URW Gothic"', 'source-sans-pro', 'sans-serif'],
+        sans: ['Avenir', 'Montserrat', 'Corbel', '"URW Gothic"', 'source-sans-pro', 'sans-serif'],
       },
       boxShadow: {
         gallery: '0 22px 55px -15px rgba(9, 9, 11, 0.16)',
