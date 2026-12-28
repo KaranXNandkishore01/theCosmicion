@@ -46,9 +46,6 @@ export default function Navbar() {
             <span className="font-serif text-lg sm:text-xl lg:text-2xl font-semibold tracking-tight block leading-none whitespace-nowrap">
               COSMICION
             </span>
-            <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.2em] text-muted-light dark:text-muted-dark leading-tight mt-0.5 whitespace-nowrap">
-              The Sketch Atelier
-            </span>
           </div>
         </Link>
 
