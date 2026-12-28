@@ -40,7 +40,7 @@ export default function TrackPage() {
           Track Your Artwork
         </h1>
         <p className="text-sm text-muted-light dark:text-muted-dark mt-2">
-          Check live studio progress on your customised commission or gallery order.
+          Check live studio progress on your custom order or gallery purchase.
         </p>
       </div>
 
@@ -60,7 +60,7 @@ export default function TrackPage() {
             }`}
           >
             <Brush className="w-3.5 h-3.5" />
-            Commission
+            Custom Order
           </button>
           <button
             type="button"
@@ -83,7 +83,7 @@ export default function TrackPage() {
         <form onSubmit={handleTrack} className="space-y-4">
           <div>
             <label className="block text-xs font-medium mb-1">
-              {mode === 'commission' ? 'Commission Code (e.g. COM-A1B2C3)' : 'Order Number (e.g. ORD-9012AB)'}
+              {mode === 'commission' ? 'Custom Order Code (e.g. COM-A1B2C3)' : 'Order Number (e.g. ORD-9012AB)'}
             </label>
             <input
               required

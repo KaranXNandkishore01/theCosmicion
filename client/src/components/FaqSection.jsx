@@ -7,7 +7,7 @@ const FAQS = [
     a: 'Ready-to-ship originals and prints dispatch within 3 working days via insured BlueDart / DHL Express (2–5 days across India, 5–8 days globally). Unframed works ship in acid-free glassine inside double-walled museum tubes; framed works ship in custom foam-lined crates.',
   },
   {
-    q: 'What is your revision policy on custom commissions?',
+    q: 'What is your revision policy on custom orders?',
     a: 'You receive a digital composition mockup before sketching begins and a high-resolution final scan before sealing. Up to two rounds of tonal or detail refinements are included at no additional charge.',
   },
   {

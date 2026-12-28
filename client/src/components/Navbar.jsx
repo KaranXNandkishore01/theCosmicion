@@ -8,7 +8,7 @@ import { useAuth } from '../context/AuthContext';
 
 const navLinks = [
   { label: 'Gallery', href: '/#gallery' },
-  { label: 'Commissions', href: '/#commissions' },
+  { label: 'Custom Orders', href: '/#commissions' },
   { label: 'Catalogue', href: '/#gallery' },
   { label: 'About', href: '/#about' },
   { label: 'Process', href: '/#process' },
@@ -32,28 +32,28 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-ink-light/10 dark:border-ink-dark/15 bg-canvas-light/85 dark:bg-canvas-dark/85 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-2 sm:gap-4">
         {/* Brand */}
-        <Link to="/" className="flex items-center gap-2.5 group">
-          <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)] group-hover:shadow-[0_0_22px_rgba(220,38,38,0.85)] group-hover:border-accent-red transition-all">
+        <Link to="/" className="flex items-center gap-2.5 sm:gap-3 min-w-0 shrink-0 group">
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)] group-hover:shadow-[0_0_22px_rgba(220,38,38,0.85)] group-hover:border-accent-red transition-all">
             <img
               src="/images/cosmecion-logo.png"
               alt="cosmecion logo"
               className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.75)]"
             />
           </div>
-          <div>
-            <span className="font-serif text-xl sm:text-2xl font-semibold tracking-tight block leading-none">
+          <div className="flex flex-col justify-center min-w-0">
+            <span className="font-serif text-lg sm:text-xl lg:text-2xl font-semibold tracking-tight block leading-none whitespace-nowrap">
               cosmecion
             </span>
-            <span className="text-[10px] uppercase tracking-[0.22em] text-muted-light dark:text-muted-dark">
-              Pipariya · Sketch Atelier
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.2em] text-muted-light dark:text-muted-dark leading-tight mt-0.5 whitespace-nowrap">
+              The Sketch Atelier
             </span>
           </div>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-7 text-sm font-medium">
+        {/* Desktop & Landscape Tablet Nav */}
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-7 text-xs xl:text-sm font-medium whitespace-nowrap">
           {navLinks.map((link) => (
             <a
               key={link.label}
@@ -73,11 +73,11 @@ export default function Navbar() {
         </nav>
 
         {/* Actions */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
           <Link
             to="/admin"
             title={user?.role === 'admin' ? 'Artist Dashboard' : 'Artist Login'}
-            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full border border-ink-light/15 dark:border-ink-dark/15 hover:border-accent-red transition-colors"
+            className="hidden md:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full border border-ink-light/15 dark:border-ink-dark/15 hover:border-accent-red transition-colors whitespace-nowrap"
           >
             <ShieldCheck className="w-3.5 h-3.5 text-accent-red" />
             <span>{user?.role === 'admin' ? 'Dashboard' : 'Studio'}</span>
@@ -98,7 +98,7 @@ export default function Navbar() {
           <button
             onClick={() => setIsOpen(true)}
             aria-label="Open cart drawer"
-            className="relative inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ink-light text-canvas-light dark:bg-ink-dark dark:text-canvas-dark text-xs font-medium hover:bg-accent-red dark:hover:bg-accent-red dark:hover:text-white transition-colors"
+            className="relative inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-full bg-ink-light text-canvas-light dark:bg-ink-dark dark:text-canvas-dark text-xs font-medium hover:bg-accent-red dark:hover:bg-accent-red dark:hover:text-white transition-colors"
           >
             <ShoppingBag className="w-4 h-4" />
             <span className="hidden sm:inline">Cart</span>

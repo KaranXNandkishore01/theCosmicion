@@ -51,7 +51,7 @@ export default function ContactFooter() {
             </div>
             <p className="text-sm text-muted-light dark:text-muted-dark max-w-md leading-relaxed">
               Original graphite, charcoal, and fine-line ink works crafted on archival cotton
-              paper. Available for private commissions, editorial illustration, and gallery
+              paper. Available for custom orders, editorial illustration, and gallery
               acquisitions.
             </p>
             <div className="space-y-2 text-xs text-muted-light dark:text-muted-dark">
@@ -155,10 +155,10 @@ export default function ContactFooter() {
               Catalogue
             </a>
             <a href="#commissions" className="hover:text-accent-red">
-              Commissions
+              Custom Orders
             </a>
             <a href="/track" className="hover:text-accent-red">
-              Order &amp; Commission Tracking
+              Order Tracking
             </a>
           </div>
         </div>

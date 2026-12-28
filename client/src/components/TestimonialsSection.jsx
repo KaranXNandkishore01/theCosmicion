@@ -21,7 +21,7 @@ const TESTIMONIALS = [
     location: 'Pune, Maharashtra',
     piece: 'Fine Line Ink Architectural Study',
     quote:
-      'We commissioned a sketch of our ancestral wada before renovating it. The composition approval step made the whole experience effortless and personal.',
+      'We ordered a custom sketch of our ancestral wada before renovating it. The composition approval step made the whole experience effortless and personal.',
   },
 ];
 
@@ -47,7 +47,7 @@ export default function TestimonialsSection() {
             </h2>
           </div>
           <p className="text-xs text-muted-light dark:text-muted-dark">
-            4.98 / 5.00 average collector rating across 180+ commissions
+            4.98 / 5.00 average collector rating across 180+ custom orders
           </p>
         </div>
 

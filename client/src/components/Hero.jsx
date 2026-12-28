@@ -80,7 +80,7 @@ export default function Hero() {
                 href="#commissions"
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-ink-light/30 dark:border-ink-dark/30 hover:border-accent-red hover:text-accent-red text-sm font-medium transition-colors"
               >
-                <span>Commission a Sketch</span>
+                <span>Order a Custom Sketch</span>
               </a>
             </div>
 

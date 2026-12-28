@@ -137,7 +137,7 @@ export default function AdminPage() {
             </div>
             <h1 className="font-serif text-3xl font-semibold">Artist Studio Login</h1>
             <p className="text-xs text-muted-light dark:text-muted-dark">
-              Sign in to manage gallery works, commissions, and collector orders.
+              Sign in to manage gallery works, custom orders, and collector purchases.
             </p>
           </div>
 
@@ -224,7 +224,7 @@ export default function AdminPage() {
         </div>
         <div className="p-6 rounded-2xl bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15">
           <Brush className="w-5 h-5 text-accent-red mb-2" />
-          <p className="text-xs text-muted-light dark:text-muted-dark">Active Commissions</p>
+          <p className="text-xs text-muted-light dark:text-muted-dark">Active Custom Orders</p>
           <p className="font-serif text-3xl font-bold mt-1">{activeCommissions}</p>
         </div>
         <div className="p-6 rounded-2xl bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15">
@@ -247,7 +247,7 @@ export default function AdminPage() {
                   : 'border border-ink-light/15 dark:border-ink-dark/15'
               }`}
             >
-              {t} ({t === 'artworks' ? artworks.length : t === 'commissions' ? commissions.length : orders.length})
+              {t === 'commissions' ? 'custom orders' : t} ({t === 'artworks' ? artworks.length : t === 'commissions' ? commissions.length : orders.length})
             </button>
           ))}
         </div>

@@ -102,7 +102,7 @@ export default function CommissionBuilder() {
       });
       setSubmitted(res.data);
     } catch (err) {
-      setError(err.response?.data?.message || 'Unable to submit commission. Kindly verify your details.');
+      setError(err.response?.data?.message || 'Unable to submit custom order. Kindly verify your details.');
     } finally {
       setSubmitting(false);
     }
@@ -136,7 +136,7 @@ export default function CommissionBuilder() {
             Bespoke Atelier Service
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mt-2">
-            Commission a Customised Sketch
+            Order a Customised Sketch
           </h2>
           <p className="text-muted-light dark:text-muted-dark mt-2 text-sm sm:text-base">
             Turn a cherished photograph into an heirloom hand-drawn sketch. Customise
@@ -151,14 +151,14 @@ export default function CommissionBuilder() {
             className="max-w-2xl mx-auto p-8 sm:p-10 rounded-3xl bg-canvas-light dark:bg-surface-dark border border-accent-red/40 text-center space-y-5 shadow-gallery dark:shadow-gallery-dark"
           >
             <CheckCircle2 className="w-14 h-14 text-emerald-600 mx-auto" />
-            <h3 className="font-serif text-3xl font-semibold">Commission Request Received</h3>
+            <h3 className="font-serif text-3xl font-semibold">Custom Order Request Received</h3>
             <p className="text-sm text-muted-light dark:text-muted-dark">
               Thank you, <span className="font-semibold text-ink-light dark:text-ink-dark">{submitted.clientName}</span>.
               Elena will review your reference photograph and share a composition proof within 48 hours.
             </p>
             <div className="inline-block px-6 py-3 rounded-2xl bg-surface-light dark:bg-canvas-dark border border-ink-light/10 dark:border-ink-dark/15">
               <p className="text-[11px] uppercase tracking-widest text-muted-light dark:text-muted-dark">
-                Commission Tracking Code
+                Custom Order Tracking Code
               </p>
               <p className="font-serif text-2xl font-bold text-accent-red mt-0.5">
                 {submitted.trackingCode}
@@ -169,7 +169,7 @@ export default function CommissionBuilder() {
                 onClick={resetBuilder}
                 className="px-6 py-2.5 rounded-full border border-ink-light/20 dark:border-ink-dark/20 text-xs font-medium hover:border-accent-red"
               >
-                Start Another Commission
+                Start Another Custom Order
               </button>
             </div>
           </motion.div>
@@ -478,7 +478,7 @@ export default function CommissionBuilder() {
                     className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-accent-red text-white text-xs font-semibold hover:bg-accent-crimson disabled:opacity-60"
                   >
                     <Sparkles className="w-4 h-4" />
-                    <span>{submitting ? 'Submitting...' : 'Submit Commission Request'}</span>
+                    <span>{submitting ? 'Submitting...' : 'Submit Custom Order'}</span>
                   </button>
                 )}
               </div>
