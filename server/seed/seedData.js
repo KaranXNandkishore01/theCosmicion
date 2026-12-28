@@ -110,9 +110,9 @@ async function seed() {
 
   await User.create([
     {
-      name: 'cosmecion Admin',
+      name: 'COSMICION Admin',
       username: 'cosmic_admin',
-      email: 'cosmic_admin@cosmecion.in',
+      email: 'cosmic_admin@cosmicion.in',
       passwordHash: adminHash,
       role: 'admin',
     },

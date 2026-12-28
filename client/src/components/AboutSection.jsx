@@ -32,10 +32,10 @@ export default function AboutSection() {
             The Artist &amp; Studio
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight">
-            cosmecion, Pipariya — Slowing time down, one pencil stroke at a time.
+            COSMICION, Pipariya — Slowing time down, one pencil stroke at a time.
           </h2>
           <p className="text-muted-light dark:text-muted-dark leading-relaxed">
-            Rooted in Pipariya, Madhya Pradesh, cosmecion honours the quiet permanence
+            Rooted in Pipariya, Madhya Pradesh, COSMICION honours the quiet permanence
             of hand-drawn work across India and beyond. Each artwork is built patiently
             over 30 to 60 hours using acid-free 300gsm Arches cotton rag, German
             Lumograph graphite, and natural willow charcoal.

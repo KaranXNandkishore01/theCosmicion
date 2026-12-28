@@ -39,8 +39,8 @@ export default function Hero() {
   const current = HERO_SLIDES[slideIdx];
 
   return (
-    <section className="relative overflow-hidden paper-grain border-b border-ink-light/10 dark:border-ink-dark/15">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-16 lg:pb-24">
+    <section className="relative overflow-hidden paper-grain hero-spotlight border-b border-ink-light/10 dark:border-ink-dark/15">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-20 lg:pb-28">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Editorial Copy */}
           <motion.div
@@ -52,7 +52,7 @@ export default function Hero() {
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-accent-red/40 bg-surface-light dark:bg-surface-dark text-xs font-medium tracking-wide text-accent-red">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>COSMECION · PIPARIYA ART STUDIO</span>
+              <span>COSMICION · PIPARIYA ART STUDIO</span>
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-semibold leading-[1.04] tracking-tight">
@@ -62,7 +62,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-base sm:text-lg text-muted-light dark:text-muted-dark max-w-xl leading-relaxed">
-              Born in Pipariya, cosmecion crafts museum-grade original sketches, fine-line
+              Born in Pipariya, COSMICION crafts museum-grade original sketches, fine-line
               architectural plates, and heirloom customised portraits on 300gsm
               cotton rag — dispatched across India and worldwide.
             </p>
@@ -117,46 +117,63 @@ export default function Hero() {
             <div className="relative mx-auto max-w-lg">
               <div className="absolute -inset-3 sm:-inset-4 border-2 border-accent-red/50 rounded-2xl pointer-events-none translate-x-3 translate-y-3" />
 
-              <div className="relative rounded-2xl overflow-hidden bg-surface-light dark:bg-surface-dark border border-ink-light/15 dark:border-ink-dark/15 shadow-gallery dark:shadow-gallery-dark">
-                <div className="aspect-[4/5] overflow-hidden relative bg-surface-light dark:bg-canvas-dark">
-                  <AnimatePresence mode="wait">
-                    <motion.img
-                      key={current.image}
-                      src={current.image}
-                      alt={current.title}
-                      initial={{ opacity: 0, x: 40 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={{ opacity: 0, x: -40 }}
-                      transition={{ duration: 0.45, ease: 'easeInOut' }}
-                      className="w-full h-full object-cover"
-                    />
-                  </AnimatePresence>
+              <div className="relative rounded-2xl overflow-hidden bg-surface-light dark:bg-surface-dark border border-ink-light/15 dark:border-ink-dark/15 shadow-[0_30px_70px_-20px_rgba(9,9,11,0.3)] dark:shadow-[0_30px_70px_-20px_rgba(220,38,38,0.28)]">
+                {/* Museum Matting Frame */}
+                <div className="p-3 sm:p-4 bg-canvas-light dark:bg-zinc-900/90">
+                  <div className="aspect-[4/5] overflow-hidden relative bg-surface-light dark:bg-canvas-dark rounded-lg border border-ink-light/10 dark:border-white/10">
+                    <AnimatePresence mode="wait">
+                      <motion.img
+                        key={current.image}
+                        src={current.image}
+                        alt={current.title}
+                        initial={{ opacity: 0, scale: 1.03, x: 30 }}
+                        animate={{ opacity: 1, scale: 1, x: 0 }}
+                        exit={{ opacity: 0, scale: 0.98, x: -30 }}
+                        transition={{ duration: 0.5, ease: 'easeInOut' }}
+                        className="w-full h-full object-cover"
+                      />
+                    </AnimatePresence>
 
-                  {/* Slide Controls */}
-                  <div className="absolute bottom-4 right-4 flex items-center gap-2">
-                    <button
-                      onClick={() =>
-                        setSlideIdx((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
-                      }
-                      aria-label="Previous featured artwork"
-                      className="p-2 rounded-full bg-ink-light/80 text-white hover:bg-accent-red transition-colors"
-                    >
-                      <ChevronLeft className="w-4 h-4" />
-                    </button>
-                    <button
-                      onClick={() => setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length)}
-                      aria-label="Next featured artwork"
-                      className="p-2 rounded-full bg-ink-light/80 text-white hover:bg-accent-red transition-colors"
-                    >
-                      <ChevronRight className="w-4 h-4" />
-                    </button>
+                    {/* Slide Indicators */}
+                    <div className="absolute bottom-4 left-4 flex items-center gap-1.5">
+                      {HERO_SLIDES.map((_, idx) => (
+                        <button
+                          key={idx}
+                          onClick={() => setSlideIdx(idx)}
+                          aria-label={`View slide ${idx + 1}`}
+                          className={`h-1.5 rounded-full transition-all duration-300 ${
+                            idx === slideIdx ? 'w-7 bg-accent-red' : 'w-2 bg-white/60 hover:bg-white'
+                          }`}
+                        />
+                      ))}
+                    </div>
+
+                    {/* Slide Controls */}
+                    <div className="absolute bottom-4 right-4 flex items-center gap-2">
+                      <button
+                        onClick={() =>
+                          setSlideIdx((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
+                        }
+                        aria-label="Previous featured artwork"
+                        className="p-2 rounded-full bg-ink-light/80 backdrop-blur-md text-white hover:bg-accent-red transition-colors"
+                      >
+                        <ChevronLeft className="w-4 h-4" />
+                      </button>
+                      <button
+                        onClick={() => setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length)}
+                        aria-label="Next featured artwork"
+                        className="p-2 rounded-full bg-ink-light/80 backdrop-blur-md text-white hover:bg-accent-red transition-colors"
+                      >
+                        <ChevronRight className="w-4 h-4" />
+                      </button>
+                    </div>
                   </div>
                 </div>
 
-                <div className="p-5 flex items-center justify-between bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15">
+                <div className="px-5 py-4 flex items-center justify-between bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15">
                   <div>
-                    <p className="text-[11px] uppercase tracking-[0.2em] text-accent-red font-semibold">
-                      Featured Original · 0{slideIdx + 1}/0{HERO_SLIDES.length}
+                    <p className="text-[11px] uppercase tracking-[0.22em] text-accent-red font-semibold">
+                      Archive No. 0{slideIdx + 1} / 0{HERO_SLIDES.length}
                     </p>
                     <h2 className="font-serif text-xl font-semibold mt-0.5">{current.title}</h2>
                   </div>

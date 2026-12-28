@@ -59,7 +59,7 @@ export default function TestimonialsSection() {
               whileInView={{ opacity: 1, x: 0, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="p-7 rounded-3xl bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 flex flex-col justify-between space-y-5"
+              className="p-7 rounded-3xl bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 hover:border-accent-red/50 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-5 shadow-sm"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">

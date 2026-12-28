@@ -20,13 +20,31 @@
 }
 
 .paper-grain {
-  background-image: radial-gradient(rgba(9, 9, 11, 0.05) 1px, transparent 0);
-  background-size: 22px 22px;
+  background-image: radial-gradient(rgba(9, 9, 11, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
 }
 
 .dark .paper-grain {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0);
-  background-size: 22px 22px;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.hero-spotlight {
+  background: radial-gradient(
+    circle at 72% 42%,
+    rgba(220, 38, 38, 0.12) 0%,
+    rgba(220, 38, 38, 0.03) 38%,
+    transparent 68%
+  );
+}
+
+.dark .hero-spotlight {
+  background: radial-gradient(
+    circle at 72% 42%,
+    rgba(220, 38, 38, 0.18) 0%,
+    rgba(220, 38, 38, 0.05) 40%,
+    transparent 70%
+  );
 }
 
 /* Marquee sliding animation */

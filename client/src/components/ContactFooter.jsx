@@ -43,11 +43,11 @@ export default function ContactFooter() {
               <div className="w-10 h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)]">
                 <img
                   src="/images/cosmecion-logo.png"
-                  alt="cosmecion logo"
+                  alt="COSMICION logo"
                   className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.75)]"
                 />
               </div>
-              <span className="font-serif text-2xl font-semibold">cosmecion</span>
+              <span className="font-serif text-2xl font-semibold">COSMICION</span>
             </div>
             <p className="text-sm text-muted-light dark:text-muted-dark max-w-md leading-relaxed">
               Original graphite, charcoal, and fine-line ink works crafted on archival cotton
@@ -57,11 +57,11 @@ export default function ContactFooter() {
             <div className="space-y-2 text-xs text-muted-light dark:text-muted-dark">
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-accent-red" />
-                studio@cosmecion.in
+                studio@cosmicion.in
               </p>
               <p className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-accent-red" />
-                cosmecion Studio, Pipariya, Madhya Pradesh
+                COSMICION Studio, Pipariya, Madhya Pradesh
               </p>
             </div>
 
@@ -149,7 +149,7 @@ export default function ContactFooter() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-light dark:text-muted-dark">
-          <p>© {new Date().getFullYear()} cosmecion — Pipariya. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} COSMICION — Pipariya. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="#gallery" className="hover:text-accent-red">
               Catalogue

@@ -54,7 +54,7 @@ export default function ProcessSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.45, delay: idx * 0.1 }}
-                className="p-6 rounded-3xl bg-canvas-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 hover:border-accent-red transition-colors relative"
+                className="p-6 rounded-3xl bg-canvas-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 hover:border-accent-red hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-gallery dark:hover:shadow-gallery-dark relative"
               >
                 <div className="flex items-center justify-between mb-6">
                   <div className="w-11 h-11 rounded-2xl bg-accent-red/15 text-accent-red flex items-center justify-center">

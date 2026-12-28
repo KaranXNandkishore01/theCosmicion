@@ -38,13 +38,13 @@ export default function Navbar() {
           <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)] group-hover:shadow-[0_0_22px_rgba(220,38,38,0.85)] group-hover:border-accent-red transition-all">
             <img
               src="/images/cosmecion-logo.png"
-              alt="cosmecion logo"
+              alt="COSMICION logo"
               className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.75)]"
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
             <span className="font-serif text-lg sm:text-xl lg:text-2xl font-semibold tracking-tight block leading-none whitespace-nowrap">
-              cosmecion
+              COSMICION
             </span>
             <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.2em] text-muted-light dark:text-muted-dark leading-tight mt-0.5 whitespace-nowrap">
               The Sketch Atelier

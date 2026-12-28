@@ -164,38 +164,40 @@ export default function GallerySection({ artworks, loading, onSelectArtwork }) {
               whileInView={{ opacity: 1, x: 0, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.5, delay: (idx % 3) * 0.08 }}
-              className="break-inside-avoid group rounded-2xl overflow-hidden bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 hover:border-accent-red transition-all shadow-sm hover:shadow-gallery dark:hover:shadow-gallery-dark"
+              className="break-inside-avoid group rounded-2xl overflow-hidden bg-surface-light dark:bg-surface-dark border border-ink-light/10 dark:border-ink-dark/15 hover:border-accent-red/70 hover:-translate-y-1.5 transition-all duration-300 shadow-sm hover:shadow-[0_24px_55px_-18px_rgba(9,9,11,0.22)] dark:hover:shadow-[0_24px_55px_-18px_rgba(220,38,38,0.2)]"
             >
               <div
                 onClick={() => onSelectArtwork(art)}
-                className="relative overflow-hidden cursor-pointer bg-canvas-light dark:bg-canvas-dark"
+                className="relative overflow-hidden cursor-pointer bg-canvas-light dark:bg-zinc-900 p-2.5 pb-0"
               >
-                <img
-                  src={art.images?.[0]}
-                  alt={art.title}
-                  className="w-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                {/* Status Badge */}
-                <div className="absolute top-3.5 left-3.5 flex gap-2">
-                  <span
-                    className={`px-3 py-1 rounded-full text-[11px] font-medium backdrop-blur-md ${
-                      !art.inStock
-                        ? 'bg-zinc-900/90 text-zinc-200'
-                        : art.isOriginal
-                        ? 'bg-canvas-light/95 text-ink-light dark:bg-surface-dark/95 dark:text-ink-dark'
-                        : 'bg-accent-red text-white'
-                    }`}
-                  >
-                    {!art.inStock ? 'Sold' : art.isOriginal ? '1/1 Original' : 'Archival Print'}
-                  </span>
-                </div>
+                <div className="overflow-hidden rounded-xl border border-ink-light/10 dark:border-white/10 relative">
+                  <img
+                    src={art.images?.[0]}
+                    alt={art.title}
+                    className="w-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  {/* Status Badge */}
+                  <div className="absolute top-3 left-3 flex gap-2">
+                    <span
+                      className={`px-3 py-1 rounded-full text-[11px] font-medium backdrop-blur-md shadow-sm ${
+                        !art.inStock
+                          ? 'bg-zinc-900/90 text-zinc-200'
+                          : art.isOriginal
+                          ? 'bg-canvas-light/95 text-ink-light dark:bg-surface-dark/95 dark:text-ink-dark'
+                          : 'bg-accent-red text-white'
+                      }`}
+                    >
+                      {!art.inStock ? 'Sold' : art.isOriginal ? '1/1 Original' : 'Archival Print'}
+                    </span>
+                  </div>
 
-                {/* Hover Overlay */}
-                <div className="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-canvas-light text-ink-light text-xs font-medium shadow">
-                    <Eye className="w-3.5 h-3.5 text-accent-red" />
-                    Inspect Detail
-                  </span>
+                  {/* Hover Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-canvas-light/95 text-ink-light text-xs font-medium shadow-lg">
+                      <Eye className="w-3.5 h-3.5 text-accent-red" />
+                      Inspect Detail
+                    </span>
+                  </div>
                 </div>
               </div>
 
