@@ -24,6 +24,7 @@ export default function App() {
                   <Route path="/" element={<HomePage />} />
                   <Route path="/track" element={<TrackPage />} />
                   <Route path="/admin" element={<AdminPage />} />
+                  <Route path="/login" element={<AdminPage />} />
                 </Routes>
               </div>
             </div>

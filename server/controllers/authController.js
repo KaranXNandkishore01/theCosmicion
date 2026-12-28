@@ -46,10 +46,17 @@ exports.login = async (req, res, next) => {
       return res.status(400).json({ message: errors.array()[0].msg });
     }
 
-    const { email, password } = req.body;
-    const user = await User.findOne({ email: email.toLowerCase() }).select('+passwordHash');
+    const { email, username, password } = req.body;
+    const identifier = (username || email || '').trim().toLowerCase();
+    if (!identifier) {
+      return res.status(400).json({ message: 'Username or email is required' });
+    }
+
+    const user = await User.findOne({
+      $or: [{ email: identifier }, { username: identifier }],
+    }).select('+passwordHash');
     if (!user) {
-      return res.status(401).json({ message: 'Invalid email or password' });
+      return res.status(401).json({ message: 'Invalid username or password' });
     }
 
     const isMatch = await user.comparePassword(password);

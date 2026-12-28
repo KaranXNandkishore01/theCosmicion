@@ -18,7 +18,7 @@ const ORDER_STATUSES = ['Pending', 'Processing', 'Shipped', 'Delivered'];
 
 export default function AdminPage() {
   const { user, loading: authLoading, login, logout } = useAuth();
-  const [email, setEmail] = useState('artist@themistos.art');
+  const [email, setEmail] = useState('cosmic_admin');
   const [password, setPassword] = useState('');
   const [authError, setAuthError] = useState('');
 
@@ -148,12 +148,13 @@ export default function AdminPage() {
           )}
 
           <div>
-            <label className="block text-xs font-medium mb-1">Studio Email</label>
+            <label className="block text-xs font-medium mb-1">Username or Studio Email</label>
             <input
-              type="email"
+              type="text"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              placeholder="cosmic_admin"
               className="w-full px-4 py-2.5 rounded-xl text-sm bg-canvas-light dark:bg-canvas-dark border border-ink-light/15 dark:border-ink-dark/15 focus:outline-none focus:border-accent-red"
             />
           </div>
@@ -178,7 +179,7 @@ export default function AdminPage() {
           </button>
 
           <p className="text-[11px] text-center text-muted-light dark:text-muted-dark">
-            Seeded Admin: <code>artist@themistos.art</code> / <code>AtelierAdmin2026!</code>
+            Admin Username: <code>cosmic_admin</code>
           </p>
         </form>
       </main>

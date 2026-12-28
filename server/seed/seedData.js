@@ -105,13 +105,14 @@ async function seed() {
     Order.deleteMany({}),
   ]);
 
-  const adminHash = await bcrypt.hash('AtelierAdmin2026!', 12);
+  const adminHash = await bcrypt.hash('Open704940axis', 12);
   const customerHash = await bcrypt.hash('Collector2026!', 12);
 
   await User.create([
     {
-      name: 'Elena Themistos',
-      email: 'artist@themistos.art',
+      name: 'cosmecion Admin',
+      username: 'cosmic_admin',
+      email: 'cosmic_admin@cosmecion.in',
       passwordHash: adminHash,
       role: 'admin',
     },
@@ -185,7 +186,7 @@ async function seed() {
   });
 
   console.log('Seed complete!');
-  console.log('Admin login: artist@themistos.art / AtelierAdmin2026!');
+  console.log('Admin login: cosmic_admin / Open704940axis');
   process.exit(0);
 }
 
