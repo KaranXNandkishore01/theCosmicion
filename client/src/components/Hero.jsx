@@ -4,22 +4,39 @@ import { ArrowRight, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 
 const HERO_SLIDES = [
   {
-    title: 'Meera in Soft Light (4B)',
-    price: '₹4,800',
-    subtitle: 'Graphite on 300gsm Arches Cotton',
-    image: '/images/art-portrait-graphite.svg',
+    title: 'Divine Gaze — Radha Krishna',
+    price: '₹3,200',
+    subtitle: 'Coloured Pencil & Fine Ink',
+    caption: 'Signed original colour study capturing serene devotion and intricate traditional adornment.',
+    image: '/images/hero-radha-krishna-colour.jpg',
   },
   {
-    title: 'Maheshwar Ghat Archway at Dusk',
-    price: '₹3,900',
-    subtitle: 'Willow Charcoal on Fabriano Paper',
-    image: '/images/art-architecture-charcoal.jpg',
+    title: 'Playful Moments — Little Radha Krishna',
+    price: '₹2,100',
+    subtitle: 'Graphite Pencil on Sketchbook Paper',
+    caption: 'Expressive monochrome character sketch rendered with clean linework and soft shading.',
+    image: '/images/hero-radha-krishna-sketch.jpg',
   },
   {
-    title: 'Botanical Study IV: Sacred Neem & Tulsi',
-    price: '₹1,200',
-    subtitle: 'Archival Fine-Line Ink on Cotton',
-    image: '/images/art-nature-ink.jpg',
+    title: 'Bal Gopal — Innocence in Graphite',
+    price: '₹2,600',
+    subtitle: 'Layered 2B–6B Graphite Study',
+    caption: 'Hand-shaded portrait celebrating soulful eyes, curled locks, and delicate peacock-feather detail.',
+    image: '/images/hero-bal-krishna.jpg',
+  },
+  {
+    title: 'Shiv–Shakti — Devotion in Crimson & Graphite',
+    price: '₹2,900',
+    subtitle: 'Graphite & Crimson Accent Study',
+    caption: 'Sacred symbolism uniting monochrome pencil shading with a bold vermilion alta accent.',
+    image: '/images/hero-shiv-shakti.jpg',
+  },
+  {
+    title: 'Shrinathji — Sacred Ornamentation',
+    price: '₹3,500',
+    subtitle: 'Fine-Line Graphite & Stippling',
+    caption: 'Intricate traditional iconography rendered with meticulous hand-drawn jewellery and floral motifs.',
+    image: '/images/hero-shrinathji.jpg',
   },
 ];
 
@@ -170,19 +187,24 @@ export default function Hero() {
                   </div>
                 </div>
 
-                <div className="px-5 py-4 flex items-center justify-between bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15">
-                  <div>
-                    <p className="text-[11px] uppercase tracking-[0.22em] text-accent-red font-semibold">
-                      Archive No. 0{slideIdx + 1} / 0{HERO_SLIDES.length}
-                    </p>
-                    <h2 className="font-serif text-xl font-semibold mt-0.5">{current.title}</h2>
+                <div className="px-5 py-4 bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15 space-y-2">
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <p className="text-[11px] uppercase tracking-[0.22em] text-accent-red font-semibold">
+                        Archive No. 0{slideIdx + 1} / 0{HERO_SLIDES.length}
+                      </p>
+                      <h2 className="font-serif text-xl font-semibold mt-0.5">{current.title}</h2>
+                    </div>
+                    <div className="text-right shrink-0">
+                      <p className="font-serif text-lg font-bold">{current.price}</p>
+                      <p className="text-xs text-muted-light dark:text-muted-dark">
+                        {current.subtitle}
+                      </p>
+                    </div>
                   </div>
-                  <div className="text-right">
-                    <p className="font-serif text-lg font-bold">{current.price}</p>
-                    <p className="text-xs text-muted-light dark:text-muted-dark">
-                      {current.subtitle}
-                    </p>
-                  </div>
+                  <p className="text-xs text-muted-light dark:text-muted-dark leading-relaxed border-t border-ink-light/10 dark:border-ink-dark/10 pt-2">
+                    {current.caption}
+                  </p>
                 </div>
               </div>
             </div>

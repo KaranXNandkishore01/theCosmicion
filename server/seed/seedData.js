@@ -9,6 +9,76 @@ const Order = require('../models/Order');
 
 const sampleArtworks = [
   {
+    title: 'Divine Gaze — Radha Krishna',
+    description:
+      'Signed original colour study by Palak Prajapati capturing serene devotion and intricate traditional adornment in coloured pencil and fine archival ink.',
+    medium: 'Colored Pencil',
+    category: 'Portrait',
+    dimensions: '29.7 × 42 cm (A3)',
+    paperType: '250gsm Stonehenge Warm White',
+    price: 3200,
+    isOriginal: true,
+    inStock: true,
+    featured: true,
+    images: ['/images/hero-radha-krishna-colour.jpg'],
+  },
+  {
+    title: 'Playful Moments — Little Radha Krishna',
+    description:
+      'Expressive monochrome character sketch rendered with clean linework and soft graphite shading in the studio sketchbook.',
+    medium: 'Graphite',
+    category: 'Portrait',
+    dimensions: '21 × 29.7 cm (A4)',
+    paperType: '220gsm Archival Sketch Paper',
+    price: 2100,
+    isOriginal: true,
+    inStock: true,
+    featured: true,
+    images: ['/images/hero-radha-krishna-sketch.jpg'],
+  },
+  {
+    title: 'Bal Gopal — Innocence in Graphite',
+    description:
+      'Hand-shaded 2B–6B graphite portrait celebrating soulful eyes, curled locks, and delicate peacock-feather detail.',
+    medium: 'Graphite',
+    category: 'Portrait',
+    dimensions: '29.7 × 42 cm (A3)',
+    paperType: '300gsm Arches Hot-Pressed Cotton',
+    price: 2600,
+    isOriginal: true,
+    inStock: true,
+    featured: true,
+    images: ['/images/hero-bal-krishna.jpg'],
+  },
+  {
+    title: 'Shiv–Shakti — Devotion in Crimson & Graphite',
+    description:
+      'Sacred symbolism uniting deep monochrome charcoal and graphite shading with a bold vermilion alta accent.',
+    medium: 'Charcoal',
+    category: 'Abstract',
+    dimensions: '29.7 × 42 cm (A3)',
+    paperType: '250gsm Fabriano Artistico',
+    price: 2900,
+    isOriginal: true,
+    inStock: true,
+    featured: true,
+    images: ['/images/hero-shiv-shakti.jpg'],
+  },
+  {
+    title: 'Shrinathji — Sacred Ornamentation',
+    description:
+      'Intricate traditional iconography rendered with meticulous hand-drawn jewellery, lotus stems, and fine-line stippling.',
+    medium: 'Ink',
+    category: 'Portrait',
+    dimensions: '29.7 × 42 cm (A3)',
+    paperType: '250gsm Fabriano Artistico',
+    price: 3500,
+    isOriginal: true,
+    inStock: true,
+    featured: true,
+    images: ['/images/hero-shrinathji.jpg'],
+  },
+  {
     title: 'Meera in Soft Light (4B)',
     description:
       'An intimate study of quiet contemplation, rendered with layered Staedtler Mars Lumograph pencils (2H to 8B) on cold-pressed cotton paper. Subtle erased highlights capture the softness of window light across the cheekbone.',
