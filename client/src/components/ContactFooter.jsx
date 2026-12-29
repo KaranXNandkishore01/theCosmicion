@@ -40,11 +40,11 @@ export default function ContactFooter() {
           {/* Studio Info */}
           <div className="lg:col-span-5 space-y-6">
             <div className="flex items-center gap-3">
-              <div className="h-[72px] w-auto shrink-0 flex items-center">
+              <div className="h-[72px] w-auto shrink-0 flex items-center group">
                 <img
                   src="/images/cosmicion-logo.png"
                   alt="COSMICION logo"
-                  className="h-full w-auto object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.6)]"
+                  className="h-full w-auto object-contain drop-shadow-none group-hover:drop-shadow-[0_0_14px_rgba(220,38,38,0.85)] transition-all duration-300"
                 />
               </div>
               <span className="font-serif text-2xl font-semibold">COSMICION</span>

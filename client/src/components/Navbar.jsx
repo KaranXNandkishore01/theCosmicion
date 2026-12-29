@@ -39,7 +39,7 @@ export default function Navbar() {
             <img
               src="/images/cosmicion-logo.png"
               alt="COSMICION logo"
-              className="h-full w-auto object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.6)] group-hover:drop-shadow-[0_0_12px_rgba(220,38,38,0.85)] transition-all"
+              className="h-full w-auto object-contain drop-shadow-none group-hover:drop-shadow-[0_0_14px_rgba(220,38,38,0.85)] transition-all duration-300"
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
