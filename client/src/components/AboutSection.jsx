@@ -13,19 +13,19 @@ export default function AboutSection() {
           transition={{ duration: 0.65 }}
           className="lg:col-span-5"
         >
-          <div className="relative rounded-3xl overflow-hidden border border-ink-light/15 dark:border-ink-dark/15 bg-gradient-to-b from-surface-light to-zinc-200 dark:from-zinc-900 dark:to-black shadow-[0_28px_65px_-20px_rgba(9,9,11,0.28)] dark:shadow-[0_28px_65px_-20px_rgba(220,38,38,0.22)]">
+          <div className="group relative rounded-3xl overflow-hidden border border-ink-light/15 dark:border-ink-dark/15 bg-gradient-to-b from-surface-light to-zinc-200 dark:from-zinc-900 dark:to-black shadow-[0_28px_65px_-20px_rgba(9,9,11,0.28)] dark:shadow-[0_28px_65px_-20px_rgba(220,38,38,0.22)]">
             <div className="p-3 sm:p-4">
               <div className="rounded-2xl overflow-hidden bg-surface-light dark:bg-zinc-950 border border-ink-light/10 dark:border-white/10">
                 <img
                   src="/images/palak-prajapati.png"
                   alt="Palak Prajapati — Founder & Sketch Artist at COSMICION"
-                  className="w-full aspect-[4/5] object-cover object-top hover:scale-105 transition-transform duration-700"
+                  className="w-full aspect-[4/5] object-cover object-top grayscale contrast-110 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                 />
               </div>
             </div>
             <div className="px-6 py-4 bg-canvas-light dark:bg-surface-dark border-t border-ink-light/10 dark:border-ink-dark/15 flex items-center justify-between">
               <div>
-                <p className="text-lg font-semibold tracking-tight">Palak Prajapati</p>
+                <p className="text-xl sm:text-2xl font-semibold tracking-tight">Palak Prajapati</p>
                 <p className="text-xs uppercase tracking-[0.18em] text-accent-red mt-0.5">
                   Owner &amp; Sketch Artist
                 </p>
@@ -48,8 +48,13 @@ export default function AboutSection() {
           <span className="text-xs uppercase tracking-[0.25em] text-accent-red font-semibold">
             Founder &amp; Sketch Artist
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight">
-            Palak Prajapati — Capturing soul, shadow, and stillness in every pencil stroke.
+          <h2 className="font-serif leading-tight">
+            <span className="block text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight">
+              Palak Prajapati
+            </span>
+            <span className="block text-lg sm:text-xl lg:text-2xl text-muted-light dark:text-muted-dark mt-2 leading-snug">
+              Capturing soul, shadow, and stillness in every pencil stroke.
+            </span>
           </h2>
           <p className="text-muted-light dark:text-muted-dark leading-relaxed">
             As the founder and lead Sketch Artist of COSMICION in Pipariya, Madhya Pradesh,
@@ -89,6 +94,23 @@ export default function AboutSection() {
           </div>
         </motion.div>
       </div>
+
+      {/* Studio Identity Banner */}
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.65 }}
+        className="mt-14 lg:mt-20 rounded-3xl overflow-hidden border border-ink-light/15 dark:border-ink-dark/15 bg-surface-light dark:bg-surface-dark p-3 sm:p-4 shadow-[0_28px_65px_-20px_rgba(9,9,11,0.22)] dark:shadow-[0_28px_65px_-20px_rgba(220,38,38,0.18)]"
+      >
+        <div className="rounded-2xl overflow-hidden border border-ink-light/10 dark:border-white/10">
+          <img
+            src="/images/cosmicion-banner.jpg"
+            alt="COSMICION — Sketch Art Gallery Brand & Studio Showcase"
+            className="w-full h-auto object-cover hover:scale-[1.015] transition-transform duration-700"
+          />
+        </div>
+      </motion.div>
     </section>
   );
 }

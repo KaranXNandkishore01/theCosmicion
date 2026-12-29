@@ -16,10 +16,10 @@ const HERO_SLIDES = [
     image: '/images/art-architecture-charcoal.jpg',
   },
   {
-    title: 'Nocturne in Charcoal & Crimson',
-    price: '₹58,000',
-    subtitle: 'Vine Charcoal & Pastel Study',
-    image: '/images/art-abstract-charcoal.jpg',
+    title: 'Botanical Study IV: Wild Olive',
+    price: '₹14,500',
+    subtitle: 'Archival Fine-Line Ink on Cotton',
+    image: '/images/art-nature-ink.jpg',
   },
 ];
 

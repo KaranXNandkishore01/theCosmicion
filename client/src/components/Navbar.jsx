@@ -35,11 +35,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-2 sm:gap-4">
         {/* Brand */}
         <Link to="/" className="flex items-center gap-2.5 sm:gap-3 min-w-0 shrink-0 group">
-          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-accent-red/70 bg-canvas-light dark:bg-canvas-dark p-0.5 shrink-0 shadow-[0_0_16px_rgba(220,38,38,0.6)] group-hover:shadow-[0_0_22px_rgba(220,38,38,0.85)] group-hover:border-accent-red transition-all">
+          <div className="h-[60px] sm:h-[66px] w-auto shrink-0 flex items-center">
             <img
-              src="/images/cosmecion-logo.png"
+              src="/images/cosmicion-logo.png"
               alt="COSMICION logo"
-              className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.75)]"
+              className="h-full w-auto object-contain drop-shadow-[0_0_8px_rgba(220,38,38,0.6)] group-hover:drop-shadow-[0_0_12px_rgba(220,38,38,0.85)] transition-all"
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
