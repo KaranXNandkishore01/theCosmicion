@@ -4,20 +4,20 @@ import { ArrowRight, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 
 const HERO_SLIDES = [
   {
-    title: 'Silent Reverie in 4B',
-    price: '₹48,500',
+    title: 'Meera in Soft Light (4B)',
+    price: '₹4,800',
     subtitle: 'Graphite on 300gsm Arches Cotton',
     image: '/images/art-portrait-graphite.svg',
   },
   {
-    title: 'Venetian Archway at Dusk',
-    price: '₹39,000',
+    title: 'Maheshwar Ghat Archway at Dusk',
+    price: '₹3,900',
     subtitle: 'Willow Charcoal on Fabriano Paper',
     image: '/images/art-architecture-charcoal.jpg',
   },
   {
-    title: 'Botanical Study IV: Wild Olive',
-    price: '₹14,500',
+    title: 'Botanical Study IV: Sacred Neem & Tulsi',
+    price: '₹1,200',
     subtitle: 'Archival Fine-Line Ink on Cotton',
     image: '/images/art-nature-ink.jpg',
   },

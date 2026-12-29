@@ -35,7 +35,7 @@ export default function AdminPage() {
     category: 'Portrait',
     dimensions: '29.7 × 42 cm (A3)',
     paperType: '300gsm Arches Hot-Pressed Cotton',
-    price: 25000,
+    price: 2500,
     isOriginal: true,
     inStock: true,
     imageUrl: '',

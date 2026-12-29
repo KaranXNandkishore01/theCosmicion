@@ -16,17 +16,17 @@ import api from '../api/axios';
 const STYLES = [
   {
     name: 'Realistic Graphite',
-    base: 9500,
+    base: 1500,
     desc: 'Fine tonal gradients (2H–8B) with lifelike skin, fabric, and light detail.',
   },
   {
     name: 'Expressive Charcoal',
-    base: 11500,
+    base: 1800,
     desc: 'Rich velvety blacks, bold contrast, and dramatic atmospheric texture.',
   },
   {
     name: 'Fine Line Ink',
-    base: 8800,
+    base: 1400,
     desc: 'Archival pigment ink with crisp architectural cross-hatching & stippling.',
   },
 ];
@@ -40,8 +40,8 @@ const SIZES = [
 
 const FRAMING = [
   { name: 'Unframed rolled', price: 0, desc: 'Acid-free tissue & museum tube' },
-  { name: 'Classic black frame', price: 3200, desc: 'Matte ash wood + UV museum glass' },
-  { name: 'Gallery oak frame', price: 4800, desc: 'Solid teakwood finish + archival mount' },
+  { name: 'Classic black frame', price: 650, desc: 'Matte ash wood + UV museum glass' },
+  { name: 'Gallery oak frame', price: 950, desc: 'Solid teakwood finish + archival mount' },
 ];
 
 export default function CommissionBuilder() {
@@ -63,7 +63,7 @@ export default function CommissionBuilder() {
     const s = STYLES.find((x) => x.name === style) || STYLES[0];
     const sz = SIZES.find((x) => x.name === size) || SIZES[1];
     const fr = FRAMING.find((x) => x.name === framingOption) || FRAMING[0];
-    const extraSubjects = (Math.max(1, subjectCount) - 1) * 3000;
+    const extraSubjects = (Math.max(1, subjectCount) - 1) * 700;
     const price = Math.round(s.base * sz.mult + extraSubjects + fr.price);
     const turnaround = sz.days + (Math.max(1, subjectCount) - 1) * 2 + (fr.price > 0 ? 3 : 0);
     return { price, turnaround };
@@ -297,7 +297,7 @@ export default function CommissionBuilder() {
                         <div>
                           <p className="text-sm font-medium">Number of Subjects / Faces</p>
                           <p className="text-xs text-muted-light dark:text-muted-dark">
-                            +₹3,000 per additional person or pet in the composition
+                            +₹700 per additional person or pet in the composition
                           </p>
                         </div>
                       </div>

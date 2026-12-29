@@ -43,7 +43,7 @@ export default function Navbar() {
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
-            <span className="font-serif text-lg sm:text-xl lg:text-2xl font-semibold tracking-tight block leading-none whitespace-nowrap">
+            <span className="font-serif text-xl sm:text-2xl lg:text-3xl font-semibold tracking-[0.06em] block leading-none whitespace-nowrap">
               COSMICION
             </span>
           </div>

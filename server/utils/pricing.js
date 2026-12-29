@@ -1,7 +1,7 @@
 const STYLE_BASE = {
-  'Realistic Graphite': 9500,
-  'Expressive Charcoal': 11500,
-  'Fine Line Ink': 8800,
+  'Realistic Graphite': 1500,
+  'Expressive Charcoal': 1800,
+  'Fine Line Ink': 1400,
 };
 
 const SIZE_MULTIPLIER = {
@@ -13,8 +13,8 @@ const SIZE_MULTIPLIER = {
 
 const FRAMING_PRICE = {
   'Unframed rolled': 0,
-  'Classic black frame': 3200,
-  'Gallery oak frame': 4800,
+  'Classic black frame': 650,
+  'Gallery oak frame': 950,
 };
 
 const SIZE_TURNAROUND = {
@@ -31,7 +31,7 @@ function calculateCommissionEstimate({ style, size, subjectCount = 1, framingOpt
   const base = STYLE_BASE[style] ?? 9500;
   const mult = SIZE_MULTIPLIER[size] ?? 1.0;
   const subjects = Math.max(1, Math.min(10, Number(subjectCount) || 1));
-  const extraSubjectFee = (subjects - 1) * 3000;
+  const extraSubjectFee = (subjects - 1) * 700;
   const framingFee = FRAMING_PRICE[framingOption] ?? 0;
 
   const estimatedPrice = Math.round(base * mult + extraSubjectFee + framingFee);

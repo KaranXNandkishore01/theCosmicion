@@ -12,7 +12,7 @@ const TESTIMONIALS = [
   {
     name: 'Ananya Iyer',
     location: 'Bengaluru, Karnataka',
-    piece: 'Venetian Archway Original',
+    piece: 'Maheshwar Ghat Archway Original',
     quote:
       'The charcoal depth on heavy Arches cotton paper is extraordinary in person. Arrived flat-packed in museum-grade condition within four days.',
   },
