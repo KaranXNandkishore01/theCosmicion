@@ -7,7 +7,7 @@ const TESTIMONIALS = [
     location: 'Mumbai, Maharashtra',
     piece: 'Customised A3 Graphite Portrait',
     quote:
-      'When we unboxed the matte-black framed portrait of my late grandfather, the entire family fell silent. The way Elena captured the light in his eyes feels truly alive.',
+      'When we unboxed the matte-black framed portrait of my late grandfather, the entire family fell silent. The way Palak captured the light in his eyes feels truly alive.',
   },
   {
     name: 'Ananya Iyer',

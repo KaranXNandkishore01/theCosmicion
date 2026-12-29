@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'Can you combine multiple photographs into one portrait?',
-    a: 'Yes! Simply upload your primary reference photograph in Step 3 and mention in the notes that you would like to combine subjects. Elena will harmonise lighting and proportions in the composition proof.',
+    a: 'Yes! Simply upload your primary reference photograph in Step 3 and mention in the notes that you would like to combine subjects. Palak will harmonise lighting and proportions in the composition proof.',
   },
 ];
 

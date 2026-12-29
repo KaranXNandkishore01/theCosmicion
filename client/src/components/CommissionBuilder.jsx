@@ -154,7 +154,7 @@ export default function CommissionBuilder() {
             <h3 className="font-serif text-3xl font-semibold">Custom Order Request Received</h3>
             <p className="text-sm text-muted-light dark:text-muted-dark">
               Thank you, <span className="font-semibold text-ink-light dark:text-ink-dark">{submitted.clientName}</span>.
-              Elena will review your reference photograph and share a composition proof within 48 hours.
+              Palak will review your reference photograph and share a composition proof within 48 hours.
             </p>
             <div className="inline-block px-6 py-3 rounded-2xl bg-surface-light dark:bg-canvas-dark border border-ink-light/10 dark:border-ink-dark/15">
               <p className="text-[11px] uppercase tracking-widest text-muted-light dark:text-muted-dark">

@@ -18,7 +18,7 @@ const STEPS = [
     num: '03',
     icon: Sparkles,
     title: 'Detailed Hand-Sketching',
-    desc: 'Elena hand-renders your piece on 300gsm cotton paper, sharing progress photographs before sealing.',
+    desc: 'Palak hand-renders your piece on 300gsm cotton paper, sharing progress photographs before sealing.',
   },
   {
     num: '04',
